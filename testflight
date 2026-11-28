@@ -11,7 +11,7 @@
     "logoUrl": "",
     "isPaintRuby": 2,
     "isBankQr": 1,
-    "listPorata": "454,921,1943,2105,2106",
+    "listPorata": "454,921,1324,1541,1514",
     "notLoginKey": "",
     "typeSv": 1,
     "typeReadHpMod": 0,
@@ -20,6 +20,27 @@
     "isUnLockOptionTemplate": 0,
     "extra3ByteLengthCommands": []
   },
+{
+    "nameServer": "ngocrongfuture",
+    "transport": "wss",
+    "serverId": "ngocrongfuture",
+    "wsUrl": "wss://fw.ngocrongfuture.com/nro-ws?server=com",
+    "address": "fw.ngocrongfuture.com",
+    "port": 443,
+    "language": 0,
+    "homeUrl": "ngocrongfuture.com",
+    "logoUrl": "",
+    "isPaintRuby": 2,
+    "isBankQr": 1,
+    "listPorata": "454,921,1324,1541,1514",
+    "notLoginKey": "",
+    "typeSv": 1,
+    "typeReadHpMod": 0,
+    "typeGetParam": 1,
+    "isUnLockOptionTemplateLoadOptionCatalog": 0,
+    "isUnLockOptionTemplate": 0,
+    "extra3ByteLengthCommands": []
+  }
   {
     "nameServer": "Vũ Trụ NRO",
     "transport": "wss",
