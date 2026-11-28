@@ -24,7 +24,7 @@
     "nameServer": "ngocrongfuture",
     "transport": "wss",
     "serverId": "ngocrongfuture",
-    "wsUrl": "wss://fw.ngocrongfuture.com/nro-ws?server=com",
+    "wsUrl": "wss://fw.ngocrongfuture.com/nro-ws?server=ngocrongfuture",
     "address": "fw.ngocrongfuture.com",
     "port": 443,
     "language": 0,
