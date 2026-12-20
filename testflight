@@ -23,30 +23,5 @@
   ""optionCountType"": ""Short"",
   ""itemOptionsType"": ""ShortIdShortParam"",
   ""extra3ByteLengthCommands"": []
-},
-{
-  ""nameServer"": ""caubenro 2"",
-  ""transport"": ""wss"",
-  ""serverId"": ""caubenro2"",
-  ""wsUrl"": ""wss://fw3.caubenro.online/nro-ws?server=caubenro2"",
-  ""wsUrls"": [
-    ""wss://fw3.caubenro.online/nro-ws?server=caubenro2"",
-    ""wss://fw4.caubenro.online/nro-ws?server=caubenro2""
-  ],
-  ""address"": ""fw.caubenro.online"",
-  ""port"": 443,
-  ""language"": 0,
-  ""homeUrl"": """",
-  ""logoUrl"": """",
-  ""isPaintRuby"": 2,
-  ""isBankQr"": 1,
-  ""listPorata"": ""454,921,1324,1541,1514"",
-  ""notLoginKey"": """",
-  ""typeSv"": 1,
-  ""typeReadHpMod"": 0,
-  ""typeGetParam"": 1,
-  ""optionCountType"": ""Short"",
-  ""itemOptionsType"": ""ShortIdShortParam"",
-  ""extra3ByteLengthCommands"": []
 }
 ]
