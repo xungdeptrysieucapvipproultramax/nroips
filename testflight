@@ -27,7 +27,7 @@
 {
   ""nameServer"": ""caubenro 2"",
   ""transport"": ""wss"",
-  ""serverId"": ""caubenro"",
+  ""serverId"": ""caubenro2"",
   ""wsUrl"": ""wss://fw3.caubenro.online/nro-ws?server=caubenro"",
   ""wsUrls"": [
     ""wss://fw3.caubenro.online/nro-ws?server=caubenro"",
