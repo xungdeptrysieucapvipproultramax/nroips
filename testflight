@@ -28,10 +28,10 @@
   ""nameServer"": ""caubenro 2"",
   ""transport"": ""wss"",
   ""serverId"": ""caubenro2"",
-  ""wsUrl"": ""wss://fw3.caubenro.online/nro-ws?server=caubenro"",
+  ""wsUrl"": ""wss://fw3.caubenro.online/nro-ws?server=caubenro2"",
   ""wsUrls"": [
-    ""wss://fw3.caubenro.online/nro-ws?server=caubenro"",
-    ""wss://fw4.caubenro.online/nro-ws?server=caubenro""
+    ""wss://fw3.caubenro.online/nro-ws?server=caubenro2"",
+    ""wss://fw4.caubenro.online/nro-ws?server=caubenro2""
   ],
   ""address"": ""fw.caubenro.online"",
   ""port"": 443,
