@@ -1,27 +1,23 @@
 [
   {
-  ""nameServer"": ""caubenro"",
-  ""transport"": ""wss"",
-  ""serverId"": ""caubenro"",
-  ""wsUrl"": ""wss://fw.caubenro.online/nro-ws?server=caubenro"",
-  ""wsUrls"": [
-    ""wss://fw1.caubenro.online/nro-ws?server=caubenro"",
-    ""wss://fw2.caubenro.online/nro-ws?server=caubenro""
-  ],
-  ""address"": ""fw.caubenro.online"",
-  ""port"": 443,
-  ""language"": 0,
-  ""homeUrl"": """",
-  ""logoUrl"": """",
-  ""isPaintRuby"": 2,
-  ""isBankQr"": 1,
-  ""listPorata"": ""454,921,1324,1541,1514"",
-  ""notLoginKey"": """",
-  ""typeSv"": 1,
-  ""typeReadHpMod"": 0,
-  ""typeGetParam"": 1,
-  ""optionCountType"": ""Short"",
-  ""itemOptionsType"": ""ShortIdShortParam"",
-  ""extra3ByteLengthCommands"": []
-}
+    ""nameServer"": ""Cauberong"",
+    ""transport"": ""tcp"",
+    ""serverId"": ""caubenrotcp"",
+    ""serviceProtocol"": ""CauBeNro"",
+    ""address"": ""ip1.diepduc.com"",
+    ""port"": 9135,
+    ""language"": 0,
+    ""homeUrl"": """",
+    ""logoUrl"": """",
+    ""isPaintRuby"": 2,
+    ""isBankQr"": 1,
+    ""listPorata"": ""454,921,1324,1541,1514"",
+    ""notLoginKey"": """",
+    ""typeSv"": 1,
+    ""typeReadHpMod"": 0,
+    ""typeGetParam"": 1,
+    ""optionCountType"": ""Short"",
+    ""itemOptionsType"": ""ShortIdShortParam"",
+    ""extra3ByteLengthCommands"": []
+  }
 ]
